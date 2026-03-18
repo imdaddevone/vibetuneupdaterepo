@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "327985325497",
+    "project_id": "vibetune-873bb",
+    "storage_bucket": "vibetune-873bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327985325497:android:904d28b4f8d856a6194268",
+        "android_client_info": {
+          "package_name": "com.vibetune.vibetune"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "327985325497-l0nqfi2v86k2vokkcve10pdu0277nds8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vibetune.vibetune",
+            "certificate_hash": "e5fdd7876c4ba92476cda400f5542fe685d43539"
+          }
+        },
+        {
+          "client_id": "327985325497-r9f0v92clfu5g2ueb2iqooltuj12nft2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIZKovScT7KdLrzNq9wu_pVW0hSNsIetE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "327985325497-r9f0v92clfu5g2ueb2iqooltuj12nft2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
